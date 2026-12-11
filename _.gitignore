@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Secrets and local settings
+.env
+
+# Your documents and everything generated from them
+data/raw/
+data/processed/
+data/index/
+
+# Chat history, spend ledger and other logs
+logs/
+
+# Scratch files
+*.tmp
+suggest.txt
+page*.txt
+step*.txt

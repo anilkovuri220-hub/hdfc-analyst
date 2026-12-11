@@ -1,0 +1,25 @@
+# HDFC Bank report analyst: Python libraries
+# Needs Python 3.10 or newer (tested on 3.12).
+# Install once, inside your virtual environment:   pip install -r requirements.txt
+#
+# Tested with: pymupdf 2.2, numpy 2.5.4, fastembed 0.9.1, anthropic 2.17.0, streamlit 1.68.0,
+#              python-dotenv 1.2.4, pytest 9.2.0
+
+# Reading and parsing the PDFs
+pymupdf>=1.24
+
+# Search (vectors and keyword scoring)
+numpy>=1.26
+
+# Local embedding model, free (downloads about 67 MB the first time it is used)
+fastembed>=0.3
+
+# Answers (used from the answering step onward)
+anthropic>=0.40
+python-dotenv>=1.0
+
+# Chat page (used from the chat page step onward)
+streamlit>=1.40
+
+# Tests
+pytest>=8.0
