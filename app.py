@@ -122,7 +122,7 @@ except SetupError as exc:
     "**Alpha version, built for learning and study.** This is an independent project and is "
     "**not associated with, endorsed by, or connected to HDFC Bank**. It reads the bank's public "
     "annual reports and can make mistakes, so check every figure against the cited page. "
-    "Nothing here is investment advice."
+    "Nothing here is investment advice.")
     st.error(f"Setup problem: {exc}")
     st.stop()
 
@@ -148,7 +148,7 @@ with st.sidebar:
 
 st.title("HDFC Bank annual report analyst")
 if years:
-    st.caption(f"Ask about FY{years[0]} to FY{years[-1]}. Answers cite the report page they come from.")
+    st.caption(f"Ask about FY{years[0]} to FY{years[-1]}. Answers cite the report page they come from. Alpha version for study purposes only. Not affiliated with HDFC Bank. Answers come only from the indexed public annual reports and are not investment advice.")
 
 for message in st.session_state.messages:
     with st.chat_message(message["role"]):
