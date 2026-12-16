@@ -1,0 +1,13 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "dim": 384,
+  "count": 18189,
+  "docs": [
+    "HDFCBANK_FY2022_annual_report",
+    "HDFCBANK_FY2023_annual_report",
+    "HDFCBANK_FY2024_annual_report",
+    "HDFCBANK_FY2025_annual_report",
+    "HDFCBANK_FY2026_annual_report"
+  ],
+  "built_at": "2026-12-16T10:37:15+00:00"
+}
