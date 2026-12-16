@@ -18,8 +18,8 @@ What happens to a question, in order:
                           is saved to the chat log.
 
 Usage (run from the project root, after indexer.py):
-    python src/ask.py "What was the net interest margin in FY2026?"
-    python src/ask.py "How did gross NPA change from FY2023 to FY2026?" --sources
+    python src/ask.py "What is Liquidity Coverage Ratio for FY2026"
+    python src/ask.py "What is HDFC Bank's total deposits in FY 2026?" --sources
     python src/ask.py "..." --no-spell --no-rerank --no-decompose      # switch steps off one by one
 """
 

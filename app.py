@@ -29,6 +29,13 @@ PASSAGE_PREVIEW_CHARS = 700
 
 st.set_page_config(page_title="HDFC Bank report analyst", page_icon="\U0001F3E6", layout="wide")
 
+if st.session_state.get("ended"):
+    st.title("Session ended")
+    st.write("Thanks for trying the alpha version. You can now close this tab.")
+    if st.button("Start a new session"):
+        st.session_state.clear()
+        st.rerun()
+    st.stop()
 
 def safe(text: str) -> str:
     """Streamlit treats $...$ as maths; escape it so amounts and prices print as written."""
@@ -144,6 +151,10 @@ with st.sidebar:
         st.warning(str(exc))
     if st.button("New chat"):
         st.session_state.messages = []
+        st.rerun()
+    if st.button("End session"):
+        st.session_state.clear()
+        st.session_state.ended = True
         st.rerun()
 
 st.title("HDFC Bank annual report analyst")
