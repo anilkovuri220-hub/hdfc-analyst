@@ -117,6 +117,12 @@ try:
     asker = get_asker()
 except SetupError as exc:
     st.title("HDFC Bank report analyst")
+    st.caption("ALPHA · Study project · Not affiliated with HDFC Bank")
+    st.info(
+    "**Alpha version, built for learning and study.** This is an independent project and is "
+    "**not associated with, endorsed by, or connected to HDFC Bank**. It reads the bank's public "
+    "annual reports and can make mistakes, so check every figure against the cited page. "
+    "Nothing here is investment advice."
     st.error(f"Setup problem: {exc}")
     st.stop()
 
@@ -125,7 +131,7 @@ st.session_state.setdefault("rated", {})
 st.session_state.setdefault("session_id", uuid.uuid4().hex[:12])
 
 with st.sidebar:
-    st.header("HDFC Bank report analyst")
+    st.header("Annual Bank report analyst")
     st.caption(DISCLAIMER)
     years = asker.available_years()
     chosen = st.multiselect("Fiscal years (optional)", years, format_func=lambda y: f"FY{y}",

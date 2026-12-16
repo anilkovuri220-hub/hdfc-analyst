@@ -49,8 +49,8 @@ from spelling import SpellChecker
 DEFAULT_MODEL = "claude-haiku-5-5"
 MAX_TOKENS = 1000
 TOP_N = 5
-DISCLAIMER = "Answers come only from the indexed HDFC Bank annual reports and are not investment advice."
-
+DISCLAIMER = ("Alpha version for study purposes only. Not affiliated with HDFC Bank. Answers come only "
+              "from the indexed public annual reports and are not investment advice.")
 # Extra arguments used for every model call (answer and decomposition)
 LLM_KWARGS = {
     "thinking": {"type": "disabled"},        # Disabled Claude thinking 12/12 6.24 AM IST
