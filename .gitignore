@@ -21,3 +21,6 @@ suggest.txt
 page*.txt
 step*.txt
 *.orig
+
+.streamlit/secrets.toml
+
