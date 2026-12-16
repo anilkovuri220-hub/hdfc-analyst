@@ -21,9 +21,10 @@ import chatlog
 from ask import ABSTAINED, ANSWERED, BUDGET, DECLINED, DISCLAIMER, ERROR, NO_EVIDENCE, SetupError, build_asker
 
 EXAMPLES = [
-    "What was the net interest margin in FY2026?",
-    "How did the gross NPA ratio change from FY2023 to FY2026?",
-    "What does the FY2026 report say about generative AI?",
+    "What is Liquidity Coverage Ratio for FY2026?"
+    "What is HDFC Bank's total deposits in FY 2026?",
+    "How did the deposits improve from FY2025 to FY2026",
+    "What are they key milestones in FY2025",
 ]
 PASSAGE_PREVIEW_CHARS = 700
 
